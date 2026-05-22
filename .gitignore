@@ -1,0 +1,45 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.sln
+*.csproj
+*.user
+bin/
+obj/
+
+# JetBrains Rider
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Game executables
+*.exe
+*.dll
+
+# Server logs
+Logs/
+*.log
+
+# Config files with sensitive data
+**/local.config.json
+**/ServerConfig.private.json
+
+# Compiled binaries
+Release/
+Debug/
